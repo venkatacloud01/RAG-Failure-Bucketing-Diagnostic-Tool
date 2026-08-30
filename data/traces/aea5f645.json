@@ -1,0 +1,17 @@
+{
+  "trace_id": "aea5f645",
+  "query": "How much notice is required for international remote work requests?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "How much notice is required for international remote work requests?"
+      },
+      "output": "International remote work requests do not have a specific notice requirement mentioned in the context. The context information focuses on the notice for revoking remote work arrangements, which is 30 days. For international remote work, employees must submit a request through HR at least 60 days in advance, but this is for approval purposes, not as a notice for revocation."
+    }
+  ],
+  "final_answer": "International remote work requests do not have a specific notice requirement mentioned in the context. The context information focuses on the notice for revoking remote work arrangements, which is 30 days. For international remote work, employees must submit a request through HR at least 60 days in advance, but this is for approval purposes, not as a notice for revocation.",
+  "ground_truth": null,
+  "injected_failure": null
+}

@@ -1,0 +1,17 @@
+{
+  "trace_id": "ae12b02a",
+  "query": "How do I report a security incident?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "How do I report a security incident?"
+      },
+      "output": "To report a security incident, you should contact security@company.com immediately and ensure that the report is submitted no later than 24 hours after discovering the incident. This includes situations like phishing emails, lost devices, or unauthorized access."
+    }
+  ],
+  "final_answer": "To report a security incident, you should contact security@company.com immediately and ensure that the report is submitted no later than 24 hours after discovering the incident. This includes situations like phishing emails, lost devices, or unauthorized access.",
+  "ground_truth": null,
+  "injected_failure": null
+}

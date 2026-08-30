@@ -1,0 +1,16 @@
+{
+  "trace_id": "159be309",
+  "query": "To request vacation, submit a request to your manager at least how many days before? Effective Date: January 15, 2023",
+  "retrieved_chunks": [
+    {
+      "chunk_id": "716d8ed3-e364-47d7-b6ca-0506ed23d2df",
+      "text": "# Vacation Policy\n\nEffective Date: January 15, 2023\n\nAll full-time employees accrue 15 days of paid vacation per year. Vacation\ndays accrue at a rate of 1.25 days per month. Unused vacation may be\ncarried over into the following year with no cap.\n\nTo request vacation, submit a request to your manager at least 5 business\ndays in advance through the HR portal.\n\nPart-time employees accrue vacation on a pro-rated basis based on hours\nworked per week.",
+      "score": 0.6271135480270863,
+      "doc_date": null
+    }
+  ],
+  "tool_calls": [],
+  "final_answer": "To request vacation, submit a request to your manager at least 5 business days in advance.",
+  "ground_truth": null,
+  "injected_failure": "stale_document"
+}

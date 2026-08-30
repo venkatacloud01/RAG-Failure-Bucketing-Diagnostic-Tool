@@ -1,0 +1,17 @@
+{
+  "trace_id": "3a6ba2c7",
+  "query": "Can parental leave be split into multiple blocks?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "Can parental leave be split into multiple blocks?"
+      },
+      "output": "Yes, parental leave can be split into two separate blocks with manager approval."
+    }
+  ],
+  "final_answer": "Yes, parental leave can be split into two separate blocks with manager approval.",
+  "ground_truth": null,
+  "injected_failure": null
+}

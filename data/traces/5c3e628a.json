@@ -1,0 +1,17 @@
+{
+  "trace_id": "5c3e628a",
+  "query": "Are part-time employees eligible for vacation accrual?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "Are part-time employees eligible for vacation accrual?"
+      },
+      "output": "Yes, part-time employees are eligible for vacation accrual. Their vacation days are accrued on a pro-rated basis based on the hours worked per week."
+    }
+  ],
+  "final_answer": "Yes, part-time employees are eligible for vacation accrual. Their vacation days are accrued on a pro-rated basis based on the hours worked per week.",
+  "ground_truth": null,
+  "injected_failure": null
+}

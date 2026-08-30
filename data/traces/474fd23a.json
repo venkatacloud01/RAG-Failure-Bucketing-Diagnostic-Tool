@@ -1,0 +1,17 @@
+{
+  "trace_id": "474fd23a",
+  "query": "What should I do in my first week as a new employee?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "What should I do in my first week as a new employee?"
+      },
+      "output": "In your first week as a new employee, you should:\n\n1. Complete the I-9 and W-4 forms through the HR portal.\n2. Set up your laptop with IT during your scheduled onboarding session.\n3. Finish the mandatory security awareness training within your first 3 business days."
+    }
+  ],
+  "final_answer": "In your first week as a new employee, you should:\n\n1. Complete the I-9 and W-4 forms through the HR portal.\n2. Set up your laptop with IT during your scheduled onboarding session.\n3. Finish the mandatory security awareness training within your first 3 business days.",
+  "ground_truth": null,
+  "injected_failure": null
+}

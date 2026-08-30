@@ -1,0 +1,17 @@
+{
+  "trace_id": "93cebb79",
+  "query": "What equipment does the company provide for remote work?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "What equipment does the company provide for remote work?"
+      },
+      "output": "The company provides a laptop, monitor, and a $500 one-time home office stipend for remote-eligible employees. Additional equipment requests must go through the IT portal and require manager approval."
+    }
+  ],
+  "final_answer": "The company provides a laptop, monitor, and a $500 one-time home office stipend for remote-eligible employees. Additional equipment requests must go through the IT portal and require manager approval.",
+  "ground_truth": null,
+  "injected_failure": null
+}

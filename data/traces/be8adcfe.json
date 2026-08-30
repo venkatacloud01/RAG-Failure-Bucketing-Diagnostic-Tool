@@ -1,0 +1,17 @@
+{
+  "trace_id": "be8adcfe",
+  "query": "What is the current expense reimbursement policy for meals?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "What is the current expense reimbursement policy for meals?"
+      },
+      "output": "Employees may be reimbursed for business expenses up to $75 per day for meals without a receipt. Expenses over $75 require an itemized receipt."
+    }
+  ],
+  "final_answer": "Employees may be reimbursed for business expenses up to $75 per day for meals without a receipt. Expenses over $75 require an itemized receipt.",
+  "ground_truth": null,
+  "injected_failure": null
+}

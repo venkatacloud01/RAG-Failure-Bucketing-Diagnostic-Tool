@@ -1,0 +1,17 @@
+{
+  "trace_id": "eb7c9d39",
+  "query": "How much notice do I need to give before taking vacation?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "How much notice do I need to give before taking vacation?"
+      },
+      "output": "You need to give at least 5 business days' notice before taking vacation by submitting a request to your manager through the HR portal."
+    }
+  ],
+  "final_answer": "You need to give at least 5 business days' notice before taking vacation by submitting a request to your manager through the HR portal.",
+  "ground_truth": null,
+  "injected_failure": null
+}

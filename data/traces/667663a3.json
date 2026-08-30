@@ -1,0 +1,17 @@
+{
+  "trace_id": "667663a3",
+  "query": "What is the process for requesting new software on a company device?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "What is the process for requesting new software on a company device?"
+      },
+      "output": "To request new software on a company device, employees should submit their requests through the IT portal. These requests are generally reviewed within 3 business days."
+    }
+  ],
+  "final_answer": "To request new software on a company device, employees should submit their requests through the IT portal. These requests are generally reviewed within 3 business days.",
+  "ground_truth": null,
+  "injected_failure": null
+}

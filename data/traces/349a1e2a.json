@@ -1,0 +1,17 @@
+{
+  "trace_id": "349a1e2a",
+  "query": "What happens if my remote work arrangement gets revoked?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "What happens if my remote work arrangement gets revoked?"
+      },
+      "output": "If your remote work arrangement is revoked, you will receive 30 days notice before the change takes effect."
+    }
+  ],
+  "final_answer": "If your remote work arrangement is revoked, you will receive 30 days notice before the change takes effect.",
+  "ground_truth": null,
+  "injected_failure": null
+}

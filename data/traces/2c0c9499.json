@@ -1,0 +1,17 @@
+{
+  "trace_id": "2c0c9499",
+  "query": "How many days of vacation do full-time employees get per year?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "How many days of vacation do full-time employees get per year?"
+      },
+      "output": "Full-time employees get 15 days of vacation per year."
+    }
+  ],
+  "final_answer": "Full-time employees get 15 days of vacation per year.",
+  "ground_truth": null,
+  "injected_failure": null
+}

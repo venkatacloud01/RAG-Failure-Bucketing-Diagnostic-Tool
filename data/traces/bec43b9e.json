@@ -1,0 +1,17 @@
+{
+  "trace_id": "bec43b9e",
+  "query": "What is required for company device security?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "What is required for company device security?"
+      },
+      "output": "For company device security, the following requirements are in place:\n- Full-disk encryption must be enabled on all company devices.\n- Automatic screen lock should be enabled after 5 minutes of inactivity.\n- Multi-factor authentication is necessary for all company accounts, including email and the HR portal.\n- Unapproved software installation is not allowed on company devices; requests for new software must be submitted through the IT portal and are generally reviewed within 3 business days."
+    }
+  ],
+  "final_answer": "For company device security, the following requirements are in place:\n- Full-disk encryption must be enabled on all company devices.\n- Automatic screen lock should be enabled after 5 minutes of inactivity.\n- Multi-factor authentication is necessary for all company accounts, including email and the HR portal.\n- Unapproved software installation is not allowed on company devices; requests for new software must be submitted through the IT portal and are generally reviewed within 3 business days.",
+  "ground_truth": null,
+  "injected_failure": null
+}

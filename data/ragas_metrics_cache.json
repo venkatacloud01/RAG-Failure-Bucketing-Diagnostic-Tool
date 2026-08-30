@@ -1,0 +1,74 @@
+{
+  "f4c53ac6": {
+    "context_precision": 0.9999999999666667,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8765098183208592
+  },
+  "cd0b233b": {
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8857487191909595
+  },
+  "d6c67624": {
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8278827239922931
+  },
+  "48836902": {
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8857487191909595
+  },
+  "b2a38bf2": {
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8857487191909595
+  },
+  "37883e24": {
+    "context_precision": 0.9999999999666667,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.7615142382173125
+  },
+  "44576274": {
+    "context_precision": 0.9999999999666667,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.7241449414645855
+  },
+  "45886878": {
+    "context_precision": 0.9999999999666667,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.7615142382173125
+  },
+  "159be309": {
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8095392813239982
+  },
+  "77d2b81a": {
+    "context_precision": 0.9999999999666667,
+    "context_recall": 1.0,
+    "faithfulness": 0.3333333333333333,
+    "answer_relevancy": 0.9100628728571784
+  },
+  "c86efd0b": {
+    "context_precision": 0.0,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8895829682331582
+  },
+  "516a48c0": {
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8095392813239982
+  }
+}

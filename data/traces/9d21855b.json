@@ -1,0 +1,17 @@
+{
+  "trace_id": "9d21855b",
+  "query": "Can I work remotely from a different country?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "Can I work remotely from a different country?"
+      },
+      "output": "Yes, you can work remotely from a different country, but you need to follow specific procedures and guidelines. You must submit a request through HR at least 60 days in advance. Approval for international remote work depends on tax and legal considerations specific to the destination country and is not guaranteed. Additionally, international remote work arrangements are capped at 90 days per calendar year, unless a separate international employment agreement is established."
+    }
+  ],
+  "final_answer": "Yes, you can work remotely from a different country, but you need to follow specific procedures and guidelines. You must submit a request through HR at least 60 days in advance. Approval for international remote work depends on tax and legal considerations specific to the destination country and is not guaranteed. Additionally, international remote work arrangements are capped at 90 days per calendar year, unless a separate international employment agreement is established.",
+  "ground_truth": null,
+  "injected_failure": null
+}

@@ -1,0 +1,17 @@
+{
+  "trace_id": "5c2b8bcd",
+  "query": "When must benefits enrollment be completed?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "lookup_date",
+      "input": {
+        "query": "When must benefits enrollment be completed?"
+      },
+      "output": "2026-08-29"
+    }
+  ],
+  "final_answer": "Today's date is 2026-08-29.",
+  "ground_truth": null,
+  "injected_failure": null
+}

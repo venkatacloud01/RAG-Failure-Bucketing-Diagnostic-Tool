@@ -1,0 +1,17 @@
+{
+  "trace_id": "61e8ccc0",
+  "query": "Does the company reimburse pet insurance?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "Does the company reimburse pet insurance?"
+      },
+      "output": "The provided context does not mention pet insurance, so there is no information to determine if the company reimburses pet insurance."
+    }
+  ],
+  "final_answer": "The provided context does not mention pet insurance, so there is no information to determine if the company reimburses pet insurance.",
+  "ground_truth": null,
+  "injected_failure": null
+}

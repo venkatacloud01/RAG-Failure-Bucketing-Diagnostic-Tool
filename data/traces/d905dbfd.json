@@ -1,0 +1,17 @@
+{
+  "trace_id": "d905dbfd",
+  "query": "How much is mileage reimbursed per mile?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "How much is mileage reimbursed per mile?"
+      },
+      "output": "Mileage is reimbursed at $0.67 per mile for personal vehicle use on company business."
+    }
+  ],
+  "final_answer": "Mileage is reimbursed at $0.67 per mile for personal vehicle use on company business.",
+  "ground_truth": null,
+  "injected_failure": null
+}

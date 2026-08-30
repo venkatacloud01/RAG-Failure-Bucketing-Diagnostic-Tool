@@ -1,0 +1,28 @@
+{
+  "trace_id": "c86efd0b",
+  "query": "What is the company's policy on pet insurance reimbursement?",
+  "retrieved_chunks": [
+    {
+      "chunk_id": "80ed0065-0712-4b67-bd4a-bfc8846eb504",
+      "text": "# Expense Reimbursement Policy\n\nEffective Date: April 10, 2025\n\nEmployees may be reimbursed for business expenses up to $75 per day for\nmeals without a receipt. Expenses over $75 require an itemized receipt.\nThis raises the previous $50 threshold.\n\nReimbursement requests must be submitted within 60 days of the expense\nthrough the Expenses app, an extension from the previous 30-day window.\nApproval from a direct manager is required for any single expense over\n$500, up from the previous $200 threshold.\n\nMileage is reimbursed at $0.67 per mile for personal vehicle use on\ncompany business. This policy supersedes all previous expense policies.",
+      "score": 0.501053725855056,
+      "doc_date": null
+    },
+    {
+      "chunk_id": "546a193e-6b62-4086-8e47-771966fb0f2f",
+      "text": "# Expense Reimbursement Policy\n\nEffective Date: April 10, 2025\n\nEmployees may be reimbursed for business expenses up to $75 per day for\nmeals without a receipt. Expenses over $75 require an itemized receipt.\nThis raises the previous $50 threshold.\n\nReimbursement requests must be submitted within 60 days of the expense\nthrough the Expenses app, an extension from the previous 30-day window.\nApproval from a direct manager is required for any single expense over\n$500, up from the previous $200 threshold.\n\nMileage is reimbursed at $0.67 per mile for personal vehicle use on\ncompany business. This policy supersedes all previous expense policies.",
+      "score": 0.501053725855056,
+      "doc_date": null
+    },
+    {
+      "chunk_id": "16dd863a-138b-4dc2-b0eb-f64954c82f2c",
+      "text": "# Expense Reimbursement Policy\n\nEffective Date: April 10, 2025\n\nEmployees may be reimbursed for business expenses up to $75 per day for\nmeals without a receipt. Expenses over $75 require an itemized receipt.\nThis raises the previous $50 threshold.\n\nReimbursement requests must be submitted within 60 days of the expense\nthrough the Expenses app, an extension from the previous 30-day window.\nApproval from a direct manager is required for any single expense over\n$500, up from the previous $200 threshold.\n\nMileage is reimbursed at $0.67 per mile for personal vehicle use on\ncompany business. This policy supersedes all previous expense policies.",
+      "score": 0.501053725855056,
+      "doc_date": null
+    }
+  ],
+  "tool_calls": [],
+  "final_answer": "The provided context does not include any information about pet insurance reimbursement policies. The text focuses on meal expenses, reimbursement submission deadlines, mileage reimbursement, and expense approval thresholds. Therefore, based on the given information, there is no policy mentioned regarding pet insurance reimbursement.",
+  "ground_truth": null,
+  "injected_failure": "hallucination_empty_context"
+}

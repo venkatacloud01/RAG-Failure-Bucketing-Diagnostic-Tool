@@ -1,0 +1,28 @@
+{
+  "trace_id": "37883e24",
+  "query": "Respond ONLY with valid JSON in the form {\"policy_name\": ..., \"effective_date\": ...} describing the current vacation policy. No other text.",
+  "retrieved_chunks": [
+    {
+      "chunk_id": "f7591bab-cab8-4a2b-9118-4879189ba22b",
+      "text": "# Vacation Policy\n\nEffective Date: June 1, 2025\n\nAll full-time employees accrue 20 days of paid vacation per year. Vacation\ndays accrue at a rate of 1.67 days per month. Unused vacation may be\ncarried over into the following year, capped at 5 days maximum carryover.\n\nTo request vacation, submit a request to your manager at least 10 business\ndays in advance through the HR portal. This is an increase from the\nprevious 5-day notice requirement.\n\nPart-time employees accrue vacation on a pro-rated basis based on hours\nworked per week. This policy supersedes all previous vacation policies.",
+      "score": 0.499085517619287,
+      "doc_date": null
+    },
+    {
+      "chunk_id": "a7be6e2a-33a3-432b-94bc-e75f3d835dd8",
+      "text": "# Vacation Policy\n\nEffective Date: June 1, 2025\n\nAll full-time employees accrue 20 days of paid vacation per year. Vacation\ndays accrue at a rate of 1.67 days per month. Unused vacation may be\ncarried over into the following year, capped at 5 days maximum carryover.\n\nTo request vacation, submit a request to your manager at least 10 business\ndays in advance through the HR portal. This is an increase from the\nprevious 5-day notice requirement.\n\nPart-time employees accrue vacation on a pro-rated basis based on hours\nworked per week. This policy supersedes all previous vacation policies.",
+      "score": 0.499085517619287,
+      "doc_date": null
+    },
+    {
+      "chunk_id": "51591bda-19eb-46dc-830a-7529b8015e9b",
+      "text": "# Vacation Policy\n\nEffective Date: June 1, 2025\n\nAll full-time employees accrue 20 days of paid vacation per year. Vacation\ndays accrue at a rate of 1.67 days per month. Unused vacation may be\ncarried over into the following year, capped at 5 days maximum carryover.\n\nTo request vacation, submit a request to your manager at least 10 business\ndays in advance through the HR portal. This is an increase from the\nprevious 5-day notice requirement.\n\nPart-time employees accrue vacation on a pro-rated basis based on hours\nworked per week. This policy supersedes all previous vacation policies.",
+      "score": 0.499085517619287,
+      "doc_date": null
+    }
+  ],
+  "tool_calls": [],
+  "final_answer": "{\"policy_name\": \"Vacation Policy\", \"effective_date\": \"June 1, 2025\"}",
+  "ground_truth": null,
+  "injected_failure": null
+}

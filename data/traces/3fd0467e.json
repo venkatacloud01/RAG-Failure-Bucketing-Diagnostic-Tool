@@ -1,0 +1,17 @@
+{
+  "trace_id": "3fd0467e",
+  "query": "What is the annual cap on international remote work days?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "What is the annual cap on international remote work days?"
+      },
+      "output": "The annual cap on international remote work days is 90 days per calendar year, unless a separate international employment agreement is established."
+    }
+  ],
+  "final_answer": "The annual cap on international remote work days is 90 days per calendar year, unless a separate international employment agreement is established.",
+  "ground_truth": null,
+  "injected_failure": null
+}

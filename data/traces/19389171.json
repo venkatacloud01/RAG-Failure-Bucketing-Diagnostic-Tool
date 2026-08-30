@@ -1,0 +1,17 @@
+{
+  "trace_id": "19389171",
+  "query": "What are the core work hours for remote employees?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "What are the core work hours for remote employees?"
+      },
+      "output": "Remote employees must be available during core hours of 10am-3pm in their local time zone."
+    }
+  ],
+  "final_answer": "Remote employees must be available during core hours of 10am-3pm in their local time zone.",
+  "ground_truth": null,
+  "injected_failure": null
+}

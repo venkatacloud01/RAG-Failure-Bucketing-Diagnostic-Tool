@@ -1,0 +1,16 @@
+{
+  "trace_id": "d6c67624",
+  "query": "What is the vacation policy?",
+  "retrieved_chunks": [
+    {
+      "chunk_id": "9c076bf7-33af-4ab8-9b2c-0946085c018c",
+      "text": "# Vacation Policy\n\nEffective Date: June 1, 2025\n\nAll full-time employees accrue 20 days of paid vacation per year. Vacation\ndays accrue at a rate of 1.67 days per month. Unused vacation may be\ncarried over into the following year, capped at 5 days maximum carryover.\n\nTo request vacation, submit a request to your manager at least 10 business\ndays in advance through the HR portal. This is an increase from the\nprevious 5-day notice requirement.\n\nPart-time employees accrue vacation on a pro-rated basis based on hours\nworked per week. This policy supersedes all previous vacation policies.",
+      "score": 0.5768290423677299,
+      "doc_date": null
+    }
+  ],
+  "tool_calls": [],
+  "final_answer": "The vacation policy states that all full-time employees accrue 20 days of paid vacation per year, with unused vacation days carried over into the following year, capped at a maximum of 5 days. Vacation days accrue at a rate of 1.67 days per month. Part-time employees accrue vacation on a pro-rated basis based on hours worked per week. To request vacation, full-time employees must submit a request to their manager at least 10 business days in advance through the HR portal, which is an increase from the previous 5-day notice requirement. This policy supersedes all previous vacation policies.",
+  "ground_truth": null,
+  "injected_failure": "stale_document"
+}

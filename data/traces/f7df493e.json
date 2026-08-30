@@ -1,0 +1,17 @@
+{
+  "trace_id": "f7df493e",
+  "query": "How many weeks of parental leave do eligible employees get?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "How many weeks of parental leave do eligible employees get?"
+      },
+      "output": "Eligible employees receive 16 weeks of fully paid parental leave."
+    }
+  ],
+  "final_answer": "Eligible employees receive 16 weeks of fully paid parental leave.",
+  "ground_truth": null,
+  "injected_failure": null
+}

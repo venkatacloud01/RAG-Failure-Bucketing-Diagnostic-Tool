@@ -1,0 +1,24 @@
+{
+  "trace_id": "6b18944f",
+  "query": "What is the current vacation policy?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "What is the current vacation policy?"
+      },
+      "output": "I don't have enough information to answer that."
+    },
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "What is the current vacation policy?"
+      },
+      "output": "I don't have enough information to answer that."
+    }
+  ],
+  "final_answer": "I don't have enough information to answer that.",
+  "ground_truth": null,
+  "injected_failure": "tool_call_loop"
+}

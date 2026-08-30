@@ -1,0 +1,17 @@
+{
+  "trace_id": "adb73400",
+  "query": "Give me the vacation policy as JSON.",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "Give me the vacation policy as JSON."
+      },
+      "output": "{\n  \"effectiveDate\": \"June 1, 2025\",\n  \"fullTimePolicy\": {\n    \"annualVacationDays\": 20,\n    \"monthlyAccrualRate\": 1.67,\n    \"carryoverPolicy\": {\n      \"maxCarryover\": 5,\n      \"carryoverCondition\": \"unused vacation may be carried over into the following year\"\n    },\n    \"requestProcedure\": {\n      \"noticeRequirement\": \"at least 10 business days in advance\",\n      \"submissionMethod\": \"through the HR portal\"\n    }\n  },\n  \"partTimePolicy\": {\n    \"vacationAccrual\": \"on a pro-rated basis based on hours worked per week\"\n  },\n  \"previousPolicy\": {\n    \"noticeRequirement\": \"5-day notice requirement\"\n  },\n  \"policyStatus\": \"This policy supersedes all previous vacation policies\"\n}"
+    }
+  ],
+  "final_answer": "{\n  \"effectiveDate\": \"June 1, 2025\",\n  \"fullTimePolicy\": {\n    \"annualVacationDays\": 20,\n    \"monthlyAccrualRate\": 1.67,\n    \"carryoverPolicy\": {\n      \"maxCarryover\": 5,\n      \"carryoverCondition\": \"unused vacation may be carried over into the following year\"\n    },\n    \"requestProcedure\": {\n      \"noticeRequirement\": \"at least 10 business days in advance\",\n      \"submissionMethod\": \"through the HR portal\"\n    }\n  },\n  \"partTimePolicy\": {\n    \"vacationAccrual\": \"on a pro-rated basis based on hours worked per week\"\n  },\n  \"previousPolicy\": {\n    \"noticeRequirement\": \"5-day notice requirement\"\n  },\n  \"policyStatus\": \"This policy supersedes all previous vacation policies\"\n}",
+  "ground_truth": null,
+  "injected_failure": null
+}

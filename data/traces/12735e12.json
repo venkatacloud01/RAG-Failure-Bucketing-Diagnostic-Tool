@@ -1,0 +1,17 @@
+{
+  "trace_id": "12735e12",
+  "query": "How long do I have to submit an expense reimbursement request?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "How long do I have to submit an expense reimbursement request?"
+      },
+      "output": "You have 60 days to submit an expense reimbursement request from the date of the expense."
+    }
+  ],
+  "final_answer": "You have 60 days to submit an expense reimbursement request from the date of the expense.",
+  "ground_truth": null,
+  "injected_failure": null
+}

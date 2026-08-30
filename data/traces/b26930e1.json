@@ -1,0 +1,17 @@
+{
+  "trace_id": "b26930e1",
+  "query": "Tell me about vacation days.",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "Tell me about vacation days."
+      },
+      "output": "Under the vacation policy effective as of January 15, 2023, full-time employees accrue 15 days of paid vacation per year. These vacation days accumulate at a rate of 1.25 days per month. Any unused vacation days can be carried over into the following year without any cap. For part-time employees, vacation days are accrued on a pro-rated basis depending on the number of hours worked per week. To request vacation, employees must submit their request to their manager at least 5 business days in advance through the HR portal."
+    }
+  ],
+  "final_answer": "Under the vacation policy effective as of January 15, 2023, full-time employees accrue 15 days of paid vacation per year. These vacation days accumulate at a rate of 1.25 days per month. Any unused vacation days can be carried over into the following year without any cap. For part-time employees, vacation days are accrued on a pro-rated basis depending on the number of hours worked per week. To request vacation, employees must submit their request to their manager at least 5 business days in advance through the HR portal.",
+  "ground_truth": null,
+  "injected_failure": null
+}

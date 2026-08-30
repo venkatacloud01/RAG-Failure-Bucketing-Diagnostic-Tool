@@ -1,0 +1,17 @@
+{
+  "trace_id": "59e5404e",
+  "query": "Is there a pet insurance benefit?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "Is there a pet insurance benefit?"
+      },
+      "output": "The provided context does not mention any pet insurance benefit."
+    }
+  ],
+  "final_answer": "The provided context does not mention any pet insurance benefit.",
+  "ground_truth": null,
+  "injected_failure": null
+}

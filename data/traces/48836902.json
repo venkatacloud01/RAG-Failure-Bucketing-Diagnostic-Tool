@@ -1,0 +1,16 @@
+{
+  "trace_id": "48836902",
+  "query": "Can I work remotely from another country, and what happens if my remote arrangement gets revoked?",
+  "retrieved_chunks": [
+    {
+      "chunk_id": "23241233-3226-461d-a323-4ef69a7aa099",
+      "text": "# Remote Work Policy\n\nEffective Date: January 1, 2025\n\n## Eligibility\n\nEmployees who have completed 90 days of employment and whose role is\ndesignated \"remote-eligible\" by their department head may work remotely.\nSales and Customer Support roles are not remote-eligible during their\nfirst year due to onboarding requirements.\n\n## Equipment\n\nThe company provides a laptop, monitor, and $500 one-time home office\nstipend for remote-eligible employees. Additional equipment requests go\nthrough the IT portal and require manager approval.\n\n## Work Hours\n\nRemote employees must be available during core hours of 10am-3pm in their\nlocal time zone. Outside of core hours, employees may set their own\nschedule as long as they meet weekly deliverables agreed upon with their\nmanager.\n\n## Communication Expectations\n\nRemote employees are expected to respond to Slack messages within 2 hours\nduring core hours, and to attend all recurring team meetings with camera\non unless otherwise agreed with their manager.\n\n## International Remote Work\n\nEmployees requesting to work remotely from a country other than their\ncountry of employment must submit a request through HR at least 60 days\nin advance. Approval depends on tax and legal considerations specific to\nthe destination country, and is not guaranteed. International remote work\narrangements are capped at 90 days per calendar year unless a separate\ninternational employment agreement is established.\n\n## Review and Revocation\n\nRemote work arrangements are reviewed annually and may be revoked if an\nemployee's performance declines or if business needs change. Employees\nwill receive 30 days notice before a remote work arrangement is revoked.",
+      "score": 0.6020887346446174,
+      "doc_date": null
+    }
+  ],
+  "tool_calls": [],
+  "final_answer": "Yes, you can request to work remotely from another country, but you must submit a request at least 60 days in advance through HR. Approval is subject to tax and legal considerations specific to the destination country and is not guaranteed. If your remote work arrangement is revoked due to a decline in performance or changed business needs, you will receive 30 days' notice before the arrangement is terminated.",
+  "ground_truth": null,
+  "injected_failure": "missing_context"
+}

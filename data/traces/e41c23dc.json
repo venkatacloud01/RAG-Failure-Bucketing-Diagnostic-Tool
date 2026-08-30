@@ -1,0 +1,17 @@
+{
+  "trace_id": "e41c23dc",
+  "query": "What is the manager approval threshold for a single expense?",
+  "retrieved_chunks": [],
+  "tool_calls": [
+    {
+      "tool_name": "retrieve_docs",
+      "input": {
+        "query": "What is the manager approval threshold for a single expense?"
+      },
+      "output": "The manager approval threshold for a single expense is $500."
+    }
+  ],
+  "final_answer": "The manager approval threshold for a single expense is $500.",
+  "ground_truth": null,
+  "injected_failure": null
+}
