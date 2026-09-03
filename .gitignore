@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+chroma_db/
+data/traces/*.json
+data/corpus/*.md
+data/ragas_metrics_cache.json
+data/classifications_cache.json
+.ipynb_checkpoints/
