@@ -1,6 +1,4 @@
 """
-Day 1, hour 4-6.
-
 Wraps pipeline.py in a LangGraph state graph with 2 tools so that
 ORCHESTRATION failures (wrong tool picked, tool-call loops) become
 possible to reproduce. A single-call RAG pipeline can't have a routing
@@ -8,7 +6,7 @@ bug by definition — this is why the agent layer exists.
 
 The router below is DELIBERATELY naive (keyword matching). That's not a
 bug to fix — it's what makes wrong_tool_selected reproducible in
-failure_inject.py (hour 6-7). Don't "improve" it until you're building
+failure_inject.py. Don't "improve" it until you're building
 the fix demo later.
 """
 from datetime import date

@@ -1,6 +1,4 @@
 """
-Day 1, hour 2-4.
-
 Plain top-k retrieval + generation query engine. Get this working end to
 end on 3-4 CLEAN queries before touching agent.py or failure_inject.py —
 you need a known-good baseline to compare failures against.

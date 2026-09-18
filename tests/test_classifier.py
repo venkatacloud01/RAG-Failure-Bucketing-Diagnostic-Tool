@@ -3,8 +3,6 @@ Eval-the-evaluator: once failure_inject.py produces labeled traces
 (injected_failure set), assert the classifier's predicted bucket matches
 the expected bucket for each scenario. This is your stretch-goal
 confusion matrix in miniature.
-
-TODO: implement once classifier.py and ragas_eval.py are working.
 """
 from src.schemas import TraceRecord
 

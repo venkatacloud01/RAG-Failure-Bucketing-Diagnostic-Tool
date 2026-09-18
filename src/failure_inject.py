@@ -1,6 +1,4 @@
 """
-Day 1, hour 6-7.
-
 Six deliberate failure scenarios, one per taxonomy.py entry. Each function
 returns a TraceRecord with injected_failure set to the matching key, so
 you can later eval the classifier against ground truth (see

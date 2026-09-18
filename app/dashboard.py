@@ -1,6 +1,4 @@
 """
-Day 2, hour 6.5-8.
-
 Streamlit dashboard: trace table with bucket badges, click into a trace to
 see retrieved chunks / tool calls / final answer, RAGAS metrics, and the
 suggested fix. This is the demoable artifact for the FDE interview script.

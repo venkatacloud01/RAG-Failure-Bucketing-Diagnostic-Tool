@@ -1,6 +1,4 @@
 """
-Day 1, hour 1-2.
-
 Build the Chroma vector index from data/corpus/.
 
 Build tip: make several docs in the corpus cover the SAME topic but with
@@ -18,7 +16,7 @@ CORPUS_DIR = "data/corpus"
 CHROMA_DIR = "chroma_db"
 COLLECTION_NAME = "rag_failure_diagnostic"
 
-# TODO: swap for BAAI/bge-small-en-v1.5 via HuggingFaceEmbedding once
+# swap for BAAI/bge-small-en-v1.5 via HuggingFaceEmbedding once
 # sentence-transformers is confirmed working in your venv.
 EMBED_MODEL = resolve_embed_model("local:BAAI/bge-small-en-v1.5")
 

@@ -1,10 +1,9 @@
 """
 Complaint -> architecture -> eval lookup table.
 
-TODO: port your existing FDE reference doc taxonomy in here. This is what
-lets the classifier hand back a concrete, defensible fix instead of just a
-bucket label. Seeded with the 6 scenarios from the build plan below —
-extend freely as you add more failure_inject.py scenarios.
+This is what lets the classifier hand back a concrete, defensible fix 
+instead of just a bucket label. Seeded with the 6 scenarios from the 
+build plan below, extend freely as you add more failure_inject.py scenarios.
 """
 
 # Each entry: bucket -> scenario_key -> {signal, fix}

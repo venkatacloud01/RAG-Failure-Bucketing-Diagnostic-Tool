@@ -1,7 +1,5 @@
 """
-Day 2, hour 0-2.
-
-Compute RAGAS metrics per trace: context_precision, context_recall,
+aCompute RAGAS metrics per trace: context_precision, context_recall,
 faithfulness, answer_relevancy. These are the evidentiary numbers the
 rule-based classifier thresholds against in classifier.py.
 

@@ -1,6 +1,4 @@
 """
-Day 2, hour 3-6.5.
-
 Hybrid classifier:
   1. Rule-based pass using RAGAS metric thresholds + trace-pattern checks
      (cheap, deterministic, handles the easy majority)

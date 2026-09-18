@@ -1,8 +1,6 @@
 """
-Day 1, hour 7-9.
-
 Run a batch of ~30-50 queries through the agent to build your working
-dataset before Day 2 (RAGAS metrics + classifier). Mix of:
+dataset Mix of:
 
   - CLEAN_QUERIES (20): one or more per corpus topic, agent should route
     and answer correctly. This is your baseline "none" bucket — the
